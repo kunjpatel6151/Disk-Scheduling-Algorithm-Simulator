@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/Victus/Desktop/B.Tech CSE/Semester-4/OS/Assignment",
-      "program": "c:/Users/Victus/Desktop/B.Tech CSE/Semester-4/OS/Assignment/build/Debug/outDebug",
+      "cwd": "d:/B.Tech CSE/Semester-4/OS/Assignment",
+      "program": "d:/B.Tech CSE/Semester-4/OS/Assignment/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
